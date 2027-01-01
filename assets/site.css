@@ -189,7 +189,7 @@ dialog.bf::backdrop{background:#000}
 
 /* yeni yıl açılışı */
 html.yy-acik{overflow:hidden;background:#000}
-.yy{position:fixed;inset:0;z-index:100;overflow:hidden;color:#fff;outline:0}
+.yy{position:fixed;inset:0;z-index:100;touch-action:pinch-zoom;overscroll-behavior:contain;overflow:hidden;color:#fff;outline:0}
 .yy-f i{position:absolute;top:0;bottom:0;left:calc(var(--n)*100vw/3);width:calc(100vw/3 + 1px);overflow:hidden;transition:transform .95s cubic-bezier(.76,0,.2,1) calc(.16s + var(--n)*.11s)}
 .yy-f i::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--n)*-100vw/3);width:100vw;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.12) 24%,rgba(0,0,0,.5) 62%,rgba(0,0,0,.9)),linear-gradient(75deg,rgba(0,0,0,.6),rgba(0,0,0,.3) 45%,rgba(0,0,0,0) 75%),url(/assets/img/saynak-yeni-yil-kapak-1920.webp) 50% 40%/cover no-repeat #000}
 .yy-i{position:relative;height:100%;display:flex;flex-direction:column;padding-block:calc(var(--ust) + 14px) clamp(28px,5.4vh,60px);transition:opacity .28s}
