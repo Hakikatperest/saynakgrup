@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saynakgrup.com/sitemap.xml
